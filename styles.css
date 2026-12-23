@@ -287,7 +287,7 @@ fieldset span{padding:9px}
 .cpa-journey .label:before{display:none}
 .cpa-journey h3{margin:18px 0 0;font-weight:600}
 .cpa-journey p{margin:6px 0 0}
-.cpa-journey time{font-weight:700;color:var(--accent)}
+.cpa-journey time{font-weight:700;color:#08783e}
 .cpa-journey p span{white-space:nowrap}
 @media(min-width:621px){.cpa-journey p span:before{content:'| '}}
 @media(max-width:620px){.cpa-journey p span{display:block}}
