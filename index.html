@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Haseeb Hussainy, CPA Candidate | Accounting &amp; Finance</title>
+<meta name="description" content="Explore Haseeb Hussainy's CPA journey, accounting experience and financial automation projects with downloadable Excel reports.">
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body id="home">
+<header><div class="wrap bar">
+<a class="brand" href="#home" aria-label="Haseeb Hussainy home">HH<span>.</span></a>
+<button id="toggle" aria-expanded="false" aria-controls="menu">Menu ☰</button>
+<nav id="menu"><a href="#projects">Projects</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#leadership">Leadership</a><a href="#athletics">Beyond the Profession</a><a class="btn" href="#contact">Contact ↗</a></nav>
+</div></header>
+<main>
+<section class="intro">
+<div class="wrap hero"><div>
+<div class="label">Toronto, Canada</div>
+<h1>Haseeb Hussainy<em>CPA Candidate</em></h1>
+<div class="actions"><a class="btn" href="#projects">Explore My Work ↓</a><a class="btn outline" href="assets/Haseeb-Hussainy-Resume.pdf" download><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4v16m-7-7 7 7 7-7M5 20v7h22v-7"/></svg>Download Resume</a></div>
+</div>
+
+</div>
+</section>
+<section id="about" class="wrap purpose">
+<div class="label">The purpose behind this portfolio</div>
+<h2>Beyond the Resume</h2>
+<p>A resume tells you what I’ve done, but there’s more to my journey than qualifications and job titles.</p>
+<p>I’ve always believed that learning is most valuable when you can put it into practice. That curiosity has led me beyond my accounting studies to explore technology, build financial tools and challenge myself in unfamiliar areas.</p>
+<p>I created this portfolio to share that journey — what I’ve learned, what I’m working on and the professional I’m becoming.</p>
+<div class="overview">
+<h3>What this portfolio brings together</h3>
+<div>
+<a href="#education"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 12l14-7 14 7-14 7zM7 15v8q9 6 18 0v-8M29 13v10"/></svg><strong>Education &amp; CPA Journey</strong><span>My academic foundation and ongoing professional development.</span></a>
+<a href="#experience"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 9V6q0-2 2-2h6q2 0 2 2v3M5 9h22q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V11q0-2 2-2ZM3 16q13 6 26 0M16 17v4"/></svg><strong>Professional Experience</strong><span>Applying accounting knowledge in practice and working directly with clients.</span></a>
+<a href="#projects"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 27v-5m7 5v-9m7 9V16m7 11V12M3 16l8-8 6 4L28 3m-7 0h7v7"/></svg><strong>Applied Projects &amp; Innovation</strong><span>Exploring practical financial solutions through Excel, Python and AI.</span></a>
+<a href="#leadership"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M17 27v-2a7 7 0 0 0-14 0v2M10 5a5 5 0 1 0 .1 0M21 5a5 5 0 1 1 0 10m0 3q8 0 8 9"/></svg><strong>Beyond Accounting</strong><span>Leadership, community involvement and the experiences that have shaped me.</span></a>
+</div></div>
+
+</section>
+<section id="projects"><div class="wrap">
+<div class="label">Featured projects</div>
+<h2>Accounting &amp; AI Automation</h2>
+<div class="section-intro">
+<p>Working in accounting made me curious about how much of our everyday work could be simplified through technology. Rather than just reading about AI and automation, I wanted to explore their practical applications myself.</p>
+<p>These projects are the result of that curiosity.</p>
+</div>
+<div class="project-shortcuts">
+<a href="#bank-reconciliation"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 11h23M10 5l-6 6 6 6M28 21H5m17-6 6 6-6 6"/></svg>Bank Reconciliation</a>
+<a href="#cash-flow"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 27v-5m7 5v-9m7 9V16m7 11V12M3 16l8-8 6 4L28 3m-7 0h7v7"/></svg>Cash Flow Forecasting</a>
+<a href="#accounts-payable"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 3h20v26H6zM10 7h12v5H10zM11 17h1m4 0h1m4 0h1M11 22h1m4 0h1m4 0h1"/></svg>Accounts Payable</a>
+</div>
+<p>All financial data in these projects is fictional.</p>
+<div id="simulator" hidden>
+<div>
+<div class="label">Interactive forecast · Fictional data</div>
+<h3>Cash Flow Scenario Simulator</h3>
+<p>How much funding would you need if customers paid late and operating costs rose?</p>
+<fieldset><legend>Customer payment delay</legend>
+<label><input type="radio" name="delay" value="0" checked><span>None</span></label><label><input type="radio" name="delay" value="1" ><span>7 days</span></label><label><input type="radio" name="delay" value="2" ><span>14 days</span></label>
+</fieldset>
+<label for="expense">Operating expense increase <output id="pct" for="expense">0%</output></label>
+<input id="expense" type="range" min="0" max="30" step="1" value="0">
+<a download href="assets/cash.xlsx">Download Excel model ↓</a>
+</div>
+<div>
+<div class="totals" aria-live="polite" aria-atomic="true"><div>Ending cash<b id="ending"></b></div><div>Peak funding requirement<b id="peak"></b></div></div>
+<svg id="plot" viewBox="0 0 520 220" role="img" aria-label="13-week closing cash in Canadian dollars"></svg>
+<div class="key">Projected cash <span>$15,000 minimum</span></div>
+<details><summary>Weekly balances &amp; assumptions</summary>
+<p>Opening cash is $32,000 CAD. Delayed receipts beyond week 13 fall outside the forecast. Supplier and debt payments stay fixed. Peak funding is the largest gap below the minimum weekly cash target.</p>
+<table><thead><tr><th>Week</th><th>Closing cash</th><th>Funding gap</th></tr></thead><tbody></tbody></table></details>
+</div></div>
+<div class="grid">
+<article id="bank-reconciliation" tabindex="-1">
+<a class="preview" href="assets/bank.png" aria-label="Enlarge Automated Bank Reconciliation Tool screenshot"><img src="assets/bank.png" alt="Automated Bank Reconciliation Tool executive dashboard"><span>⤢</span></a>
+<div class="copy"><div class="label">01 / Financial accuracy</div>
+<h3>Automated Bank Reconciliation</h3><p>I built a tool that matches bank and ledger entries and sets aside differences for review, so accountants can focus on exceptions.</p>
+<strong>200</strong>Sample transaction records processed
+<details><summary aria-label="Explore Project — Bank reconciliation">Explore Project</summary>
+<h4>The problem</h4><p>An unrecorded bank fee can overstate cash. Finding it by checking every entry manually takes time.</p>
+<h4>My approach</h4><p>I separated matched records from exceptions and generated draft journal entries in a six-sheet Excel report.</p>
+<h4>Sample results</h4><p>The tool proposed two entries for possible bank fees.</p>
+<h4>Limitations</h4><p>Each fee needs supporting evidence and approval before posting.</p>
+<h4>Tools</h4><p>Python · Excel · OpenAI Codex · VS Code</p>
+</details><div class="links"><a href="https://github.com/10haseeb/Automated-Bank-Reconciliation">GitHub ↗</a><a download href="assets/bank.xlsx">Excel report ↓</a></div></div></article>
+<article id="cash-flow" tabindex="-1">
+<a class="preview" href="assets/cash.png" aria-label="Enlarge 13-Week Cash Flow Forecasting Model screenshot"><img src="assets/cash.png" alt="13-Week Cash Flow Forecasting Model executive dashboard"><span>⤢</span></a>
+<div class="copy"><div class="label">02 / Financial planning</div>
+<h3>13-Week Cash Flow Forecast</h3><p>I modelled how payment delays and rising costs affect weekly cash balances so a team can plan financing before a shortfall.</p>
+<strong>$33,734</strong>Peak funding need in the sample base case
+<details><summary aria-label="Explore Project — Cash flow forecast">Explore Project</summary>
+<h4>The problem</h4><p>A positive quarter-end balance can hide a cash shortage earlier in the quarter.</p>
+<h4>My approach</h4><p>I combined 51 records from five datasets and compared three scenarios against a $15,000 minimum cash balance.</p>
+<h4>Sample results</h4><p>Cash ended at $29,540, yet the largest funding gap came in week 6.</p>
+<h4>Limitations</h4><p>The forecast depends on collection dates and cost assumptions. Receipts after week 13 fall outside the model.</p>
+<h4>Tools</h4><p>Python · Excel · OpenAI Codex · VS Code</p>
+</details><div class="links"><a href="https://github.com/10haseeb/13-Week-Cash-Flow-Forecast">GitHub ↗</a><a download href="assets/cash.xlsx">Excel report ↓</a></div></div></article>
+<article id="accounts-payable" tabindex="-1">
+<a class="preview" href="assets/ap.png" aria-label="Enlarge Automated Accounts Payable Dashboard screenshot"><img src="assets/ap.png" alt="Automated Accounts Payable Dashboard executive dashboard"><span>⤢</span></a>
+<div class="copy"><div class="label">03 / Working capital</div>
+<h3>Automated Accounts Payable Dashboard</h3><p>I built a dashboard that ranks overdue invoices and flags potential duplicates so reviewers can decide what to pay and what to check first.</p>
+<strong>$92,023</strong>Overdue across the sample invoices
+<details><summary aria-label="Explore Project — Accounts payable">Explore Project</summary>
+<h4>The problem</h4><p>A payment list alone doesn’t show which invoices are overdue or may have been entered twice.</p>
+<h4>My approach</h4><p>I matched 150 invoices across 20 suppliers against 133 payments and grouped unpaid amounts by age.</p>
+<h4>Sample results</h4><p>The report identified $148,900 outstanding and five groups of potential duplicate invoices.</p>
+<h4>Limitations</h4><p>A flagged invoice needs verification against supplier records before withholding payment.</p>
+<h4>Tools</h4><p>Python · Excel · OpenAI Codex · VS Code</p>
+</details><div class="links"><a href="https://github.com/10haseeb/Automated-AP-Dashboard">GitHub ↗</a><a download href="assets/ap.xlsx">Excel report ↓</a></div></div></article>
+</div></div></section>
+<section id="education" class="wrap">
+<div class="label">CPA Ontario</div><h2>Education &amp; CPA Journey</h2>
+<ol class="steps"><li><b>Core 1</b>Completed</li><li><b>Core 2</b>Completed</li><li><b>Assurance</b>Written December 2026<br>Results pending</li><li><b>Taxation</b>Written December 2026<br>Results pending</li><li><b>Common Final Examination (CFE)</b><strong>Expected September 2027</strong></li></ol>
+<div class="degree"><img src="assets/tmu.svg" alt="" loading="lazy"><div><h3>Toronto Metropolitan University</h3>Bachelor of Commerce — Accounting<br>2020–2025</div><div class="gpa"><strong>3.71</strong>GPA / 4.33</div></div>
+</section>
+<section class="wrap split" id="experience">
+<h2>Professional Experience</h2>
+<div class="career">
+<div class="position">
+<img src="assets/eclipse.jpg" alt="" loading="lazy">
+<div><h3>Eclipse Advantage</h3><b>Accounting Assistant Intern</b><small>January – June 2026</small></div>
+<div><p>I processed supplier invoices and verified account coding, approvals and supporting documents. At month-end, I reconciled vendor statements and worked with suppliers and internal teams to resolve payment differences.</p></div>
+</div>
+<div class="position">
+<img src="assets/bay.jpg" alt="" loading="lazy">
+<div><h3>Hudson’s Bay</h3><b>Sales Associate → Accounting Associate</b><small>January 2024 – April 2025 · Accounting role</small></div>
+<div><p>I earned my team’s trust on the sales floor and moved into accounting, where I took responsibility for daily reconciliations.</p>
+<div class="daily"><b>$50,000+</b> Daily financial activity reconciled</div>
+<p>When totals differed, I traced deposits back to transactions and supporting records to resolve discrepancies before reporting.</p></div>
+</div>
+<div class="position">
+<img src="assets/ca.png" alt="" loading="lazy">
+<div><h3>Canada Revenue Agency — CVITP</h3><b>Volunteer Income Tax Preparer</b><small>January 2025 – Present</small></div>
+<div><p>I prepared and electronically filed T1 returns for community members. I reviewed T4, T4A and T2202 slips, clarified missing information with clients and explained how deductions, credits and benefits affected their returns.</p></div>
+</div></div></section>
+<section id="skills"><div class="wrap">
+<h2>Technical <em>Expertise</em></h2>
+<div class="practice">
+<div>
+<svg aria-hidden="true" viewBox="0 0 32 32"><path d="M6 3h20v26H6zM10 7h12v5H10zM11 17h1m4 0h1m4 0h1M11 22h1m4 0h1m4 0h1"/></svg>
+<h3>Accounting</h3>
+<ul><li>Account Reconciliations</li><li>Accounts Payable</li><li>Month-End Reporting</li></ul>
+</div>
+<div>
+<svg aria-hidden="true" viewBox="0 0 32 32"><path d="M6 3h13l7 7v19H6zM19 3v7h7M11 23l10-10M12 13a1.5 1.5 0 1 0 .01 0M20 20a1.5 1.5 0 1 0 .01 0"/></svg>
+<h3>Taxation</h3>
+<ul><li>Personal Tax Returns (T1)</li><li>Corporate Tax (T2) Knowledge</li><li>GST/HST &amp; Tax Compliance</li></ul>
+</div>
+<div>
+<svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 3l11 4v8q0 9-11 14Q5 24 5 15V7zM10 15l4 4 8-8"/></svg>
+<h3>Assurance</h3>
+<ul><li>Audit Procedures</li><li>Risk Assessment &amp; Materiality</li><li>Internal Controls</li><li><small>CPA studies</small></li></ul>
+</div>
+<div>
+<svg aria-hidden="true" viewBox="0 0 32 32"><path d="M3 5h26v18H3zM16 23v5m-6 0h12"/></svg>
+<h3>Technology &amp; Automation</h3>
+<ul><li>Microsoft Excel · Power BI</li><li>TurboTax · Python</li><li>OpenAI Codex · Visual Studio Code</li></ul>
+</div>
+</div>
+<div class="excel" id="excel">
+<div class="excel-top">
+<img src="assets/excel.svg" alt="" loading="lazy">
+<div><h3>Microsoft Excel</h3><p>Financial Analysis, Modelling &amp; Reporting</p></div>
+</div>
+<table aria-label="Excel skills and accounting applications">
+<thead><tr><th scope="col">Excel Skills</th><th scope="col">Practical Application</th></tr></thead>
+<tbody>
+<tr><th scope="row">XLOOKUP &amp; VLOOKUP</th><td>Transaction matching and reconciliations</td></tr>
+<tr><th scope="row">PivotTables</th><td>Financial summaries and reporting</td></tr>
+<tr><th scope="row">SUMIFS &amp; COUNTIFS</th><td>Expense and transaction analysis</td></tr>
+<tr><th scope="row">IF &amp; IFERROR</th><td>Identifying discrepancies and exceptions</td></tr>
+<tr><th scope="row">Conditional Formatting</th><td>Highlighting overdue balances and errors</td></tr>
+<tr><th scope="row">Financial Modelling</th><td>Budgeting and <a href="#simulator">cash flow forecasting ↑</a></td></tr>
+<tr><th scope="row">Charts &amp; Dashboards</th><td>Visualizing financial performance</td></tr>
+</tbody></table>
+</div></div></section>
+<section id="leadership" class="wrap">
+<h2>Leadership &amp; Community</h2>
+<div class="community">
+<div class="association">
+<div class="budget"><strong>$10,000</strong> Budget managed</div>
+<div><h3>Vice President of Finance</h3><b>TMU Financial Planning Association</b>
+<p>Managing a $10,000 budget taught me that financial responsibility goes beyond tracking expenses. It involves making thoughtful decisions, balancing competing priorities and ensuring resources are used meaningfully.</p></div>
+</div>
+<div class="civic">
+<div><img src="assets/ddsb.svg" loading="lazy" alt="Durham District School Board"><h3>Substitute Elementary Educator</h3><b>Durham District School Board</b>
+<p>No two classrooms were quite the same. Stepping into unfamiliar environments taught me how to build rapport quickly, adapt my communication and take responsibility even when circumstances were unpredictable.</p></div>
+<div><a class="charity" href="https://ftnd.ca/">Feed the Need <em>in Durham ↗</em></a><h3>Community Volunteer</h3><b>Feed the Need in Durham</b>
+<p>Volunteering with Feed the Need in Durham has been a meaningful way to give back to the community. It has reminded me of the importance of looking beyond personal ambitions and contributing to something larger than myself.</p></div>
+</div></div></section>
+<section id="athletics" class="wrap">
+<h2>Beyond the Profession</h2>
+<p class="section-intro">Outside of accounting, I enjoy playing soccer, running, reading and challenging myself in new ways. I value experiences that require patience, consistency and the willingness to improve over time.</p>
+<p class="photo-note">Illustrative sports photography from Unsplash.</p>
+
+<div class="athletes">
+<div>
+
+<img class="action-shot" src="assets/soccer.jpg" loading="lazy" alt="">
+<h3>International Soccer</h3>
+<p>Soccer has been a significant part of my life, giving me the opportunity to play in Canada, the United States, Sweden and Denmark. Some of my most memorable experiences have come from travelling, competing and connecting with people through the sport.</p>
+<ul class="countries"><li><img src="assets/ca.png" alt="">Canada</li><li><img src="assets/us.png" alt="">United States</li><li><img src="assets/se.png" alt="">Sweden</li><li><img src="assets/dk.png" alt="">Denmark</li></ul>
+<img class="atlas" loading="lazy" src="assets/atlantic.svg" alt="North Atlantic map highlighting Canada, the United States, Sweden and Denmark, with Toronto and Copenhagen marked">
+<strong>Teamwork · Discipline · Global Experience</strong>
+
+</div>
+<div class="running">
+
+<img class="action-shot" src="assets/running.jpg" loading="lazy" alt="">
+<h3>Running</h3>
+<p>What I enjoy about running is the simplicity of it. Progress comes from showing up consistently, challenging yourself and gradually improving. Completing a half marathon is one milestone in that journey.</p>
+<dl><div><dt>5K</dt><dd>30:32</dd></div><div><dt>10K</dt><dd>1:01:32</dd></div><div><dt>Half Marathon</dt><dd>2:21:18</dd></div></dl>
+<strong>Consistency · Endurance · Personal Growth</strong>
+
+</div></div></section>
+</main>
+<footer id="contact"><div class="wrap split"><h2>Let’s Connect.</h2><p>I’m excited about the next chapter of my accounting career and the opportunities to learn from experienced professionals, contribute meaningful work and continue growing.</p>
+<p>If you’d like to connect, I’d love to hear from you.</p><div class="actions">
+<a href="https://www.linkedin.com/in/haseebhussainy/">LinkedIn ↗</a><a href="mailto:haseebhussainy10@gmail.com">Email Me</a><a href="https://github.com/10haseeb">GitHub ↗</a><a download href="assets/Haseeb-Hussainy-Resume.pdf">Download Resume (PDF) ↓</a>
+</div></div></footer>
+<dialog aria-label="Project screenshot"><form method="dialog"><button>Close ×</button></form><img alt=""></dialog>
+</body></html>
