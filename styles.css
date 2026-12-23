@@ -312,10 +312,14 @@ fieldset span{padding:9px}
 .budget{color:var(--accent);font-weight:bold;letter-spacing:.05em}
 .budget strong{display:block;font:clamp(46px,5vw,68px)/1.2 Georgia;letter-spacing:-.05em;color:var(--ink)}
 .community b{display:block;color:var(--accent);font-size:15px;margin-top:4px}
-.civic{display:grid;grid-template-columns:1fr 1fr;gap:8%;margin-top:36px}
-.civic img,.charity{height:54px;width:auto;display:block;margin-bottom:16px}
-.charity{font:bold 21px/1.1 Georgia;width:max-content}
-.charity em{font:italic 21px Georgia;color:var(--accent);margin:0}
+.civic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:4%;margin-top:40px}
+.civic img{height:58px;max-width:100%;width:auto;object-fit:contain;display:block}
+.civic .charity{display:block;width:fit-content}
+.civic h3{margin:18px 0 0;font-size:clamp(18px,1.55vw,21px);text-wrap:balance}
+.civic small{display:block;margin-top:10px;color:#54697c}
+@media(min-width:821px){
+.civic>div{display:grid;grid-template-rows:subgrid;grid-row:span 5}
+}
 #athletics{padding-top:54px}
 .athletes{gap:7%}
 .athletes h3{margin:0}
@@ -332,7 +336,7 @@ footer p{max-width:55ch;margin:16px auto 0;font-size:18px}
 
 
 
-.civic{gap:32px}
+.civic{column-gap:32px}
 .hero .actions{gap:7px}
 
 .athletes dl div{padding:12px 0}
@@ -366,6 +370,7 @@ footer p{max-width:55ch;margin:16px auto 0;font-size:18px}
 @media(max-width:820px){
 .practice{gap:24px}
 .association,.civic{grid-template-columns:1fr}
+.civic{row-gap:32px}
 .excel{padding:20px}
 .excel table{font-size:14px}
 .excel td{padding-right:0}
@@ -424,10 +429,3 @@ footer p+p{color:#98e6da}
 @media(min-width:821px) and (max-width:1180px){nav{gap:12px;font-size:13px}nav .btn{padding:8px 12px}}
 @media(max-width:820px){.section-intro,footer p{font-size:16px}}
 
-.coaching{display:flex;align-items:flex-start;gap:14px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line);font-size:15px}
-.coaching img{flex:none;object-fit:contain}
-.coaching h4{font-size:17px;margin:0 0 2px;line-height:1.35}
-.coaching small{display:block;color:#54697c;font-size:13px}
-.coaching p{margin:5px 0 0;line-height:1.45}
-@media(max-width:540px){.coaching{gap:10px}.coaching img{width:40px;height:40px}}
-.coaching+strong{text-wrap:balance}
