@@ -423,3 +423,11 @@ article{scroll-margin-top:25px}
 footer p+p{color:#98e6da}
 @media(min-width:821px) and (max-width:1180px){nav{gap:12px;font-size:13px}nav .btn{padding:8px 12px}}
 @media(max-width:820px){.section-intro,footer p{font-size:16px}}
+
+.coaching{display:flex;align-items:flex-start;gap:14px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line);font-size:15px}
+.coaching img{flex:none;object-fit:contain}
+.coaching h4{font-size:17px;margin:0 0 2px;line-height:1.35}
+.coaching small{display:block;color:#54697c;font-size:13px}
+.coaching p{margin:5px 0 0;line-height:1.45}
+@media(max-width:540px){.coaching{gap:10px}.coaching img{width:40px;height:40px}}
+.coaching+strong{text-wrap:balance}
