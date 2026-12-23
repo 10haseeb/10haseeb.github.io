@@ -287,13 +287,13 @@ fieldset span{padding:9px}
 .cpa-journey .label:before{display:none}
 .cpa-journey h3{margin:18px 0 0;font-weight:600}
 .cpa-journey p{margin:6px 0 0}
-.cpa-journey abbr{text-decoration:none}
+.cpa-journey time{font-weight:700;color:var(--accent)}
 .cpa-journey p span{white-space:nowrap}
 @media(min-width:621px){.cpa-journey p span:before{content:'| '}}
 @media(max-width:620px){.cpa-journey p span{display:block}}
 .cpa-journey .steps{margin:38px 0 0}
 @media(min-width:821px){
-.cpa-journey .steps{grid-template-columns:repeat(4,1fr) .8fr}
+.cpa-journey .steps{grid-template-columns:repeat(2,.8fr) repeat(2,1fr) 1.45fr}
 .cpa-journey .steps li{padding-top:52px}
 .cpa-journey .steps li:before{line-height:24px}
 }
