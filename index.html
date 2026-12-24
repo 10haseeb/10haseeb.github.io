@@ -87,7 +87,8 @@
 <div class="project-shortcuts">
 <a href="#bank-reconciliation"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 11h23M10 5l-6 6 6 6M28 21H5m17-6 6 6-6 6"/></svg>Bank Reconciliation</a>
 <a href="#cash-flow"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 27v-5m7 5v-9m7 9V16m7 11V12M3 16l8-8 6 4L28 3m-7 0h7v7"/></svg>Cash Flow Forecasting</a>
-<a href="#accounts-payable"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 3h20v26H6zM10 7h12v5H10zM11 17h1m4 0h1m4 0h1M11 22h1m4 0h1m4 0h1"/></svg>Accounts Payable</a>
+<a href="#corporate-tax"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 3h14l6 6v20H6zM20 3v7h6M11 24l10-10M13 15a1 1 0 1 1-2 0 1 1 0 1 1 2 0M21 23a1 1 0 1 1-2 0 1 1 0 1 1 2 0"/></svg>Corporate Tax &amp; T2</a>
+<a href="#audit-testing"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 3h14l6 6v20H6zM20 3v7h6M10 18l4 4 8-9"/></svg>Audit Testing</a>
 </div>
 <p>All financial data in these projects is fictional.</p>
 <div id="simulator" hidden>
@@ -120,7 +121,6 @@
 <h4>The problem</h4><p>An unrecorded bank fee can overstate cash. Finding it by checking every entry manually takes time.</p>
 <h4>My approach</h4><p>I separated matched records from exceptions and generated draft journal entries in a six-sheet Excel report.</p>
 <h4>Sample results</h4><p>The tool proposed two entries for possible bank fees.</p>
-<h4>Limitations</h4><p>Each fee needs supporting evidence and approval before posting.</p>
 <h4>Tools</h4><p>Python · Excel · OpenAI Codex · VS Code</p>
 </details><div class="links"><a href="https://github.com/10haseeb/Automated-Bank-Reconciliation">GitHub ↗</a><a download href="assets/bank.xlsx">Excel report ↓</a></div></div></article>
 <article id="cash-flow" tabindex="-1">
@@ -132,21 +132,30 @@
 <h4>The problem</h4><p>A positive quarter-end balance can hide a cash shortage earlier in the quarter.</p>
 <h4>My approach</h4><p>I combined 51 records from five datasets and compared three scenarios against a $15,000 minimum cash balance.</p>
 <h4>Sample results</h4><p>Cash ended at $29,540, yet the largest funding gap came in week 6.</p>
-<h4>Limitations</h4><p>The forecast depends on collection dates and cost assumptions. Receipts after week 13 fall outside the model.</p>
 <h4>Tools</h4><p>Python · Excel · OpenAI Codex · VS Code</p>
 </details><div class="links"><a href="https://github.com/10haseeb/13-Week-Cash-Flow-Forecast">GitHub ↗</a><a download href="assets/cash.xlsx">Excel report ↓</a></div></div></article>
-<article id="accounts-payable" tabindex="-1">
-<a class="preview" href="assets/ap.png" aria-label="Enlarge Automated Accounts Payable Dashboard screenshot"><img src="assets/ap.png" alt="Automated Accounts Payable Dashboard executive dashboard"><span>⤢</span></a>
-<div class="copy"><div class="label">03 / Working capital</div>
-<h3>Automated Accounts Payable Dashboard</h3><p>I built a dashboard that ranks overdue invoices and flags potential duplicates so reviewers can decide what to pay and what to check first.</p>
-<strong>$92,023</strong>Overdue across the sample invoices
-<details><summary aria-label="Explore Project — Accounts payable">Explore Project</summary>
-<h4>The problem</h4><p>A payment list alone doesn’t show which invoices are overdue or may have been entered twice.</p>
-<h4>My approach</h4><p>I matched 150 invoices across 20 suppliers against 133 payments and grouped unpaid amounts by age.</p>
-<h4>Sample results</h4><p>The report identified $148,900 outstanding and five groups of potential duplicate invoices.</p>
-<h4>Limitations</h4><p>A flagged invoice needs verification against supplier records before withholding payment.</p>
-<h4>Tools</h4><p>Python · Excel · OpenAI Codex · VS Code</p>
-</details><div class="links"><a href="https://github.com/10haseeb/Automated-AP-Dashboard">GitHub ↗</a><a download href="assets/ap.xlsx">Excel report ↓</a></div></div></article>
+<article id="corporate-tax" tabindex="-1">
+<a class="preview" href="assets/tax.png" aria-label="Enlarge corporate tax dashboard screenshot"><img src="assets/tax.png" alt="Canadian Corporate Tax Calculator &amp; T2 Simulator dashboard"><span>⤢</span></a>
+<div class="copy"><div class="label">03 / Corporate tax</div>
+<h3>Canadian Corporate Tax Calculator &amp; T2 Simulator</h3><p>I used Python and Excel to automate federal and Ontario corporate tax calculations, build CCA schedules and simulate T2 preparation.</p>
+<strong>$4,315</strong>Potential current-year tax savings
+<details><summary aria-label="Explore Project — Corporate tax">Explore Project</summary>
+<h4>The problem</h4><p>How much could a corporation save this year under different tax planning scenarios?</p>
+<h4>My approach</h4><p>I compared four scenarios and generated tax working papers and a simulated T2 return.</p>
+<h4>Sample results</h4><p>The comparison identified $4,315 in potential current-year tax savings.</p>
+<h4>Tools</h4><p>Python · Excel · OpenAI Codex</p>
+</details><div class="links"><a href="https://github.com/10haseeb/Canadian-Corporate-Tax-T2-Simulator">GitHub ↗</a><a download href="assets/tax.xlsx">Excel report ↓</a></div></div></article>
+<article id="audit-testing" tabindex="-1">
+<a class="preview" href="assets/audit.png" aria-label="Enlarge audit testing dashboard"><img src="assets/audit.png" alt="Automated Audit Testing Tool dashboard"><span>⤢</span></a>
+<div class="copy"><div class="label">04 / Audit &amp; assurance</div>
+<h3>Automated Audit Testing Tool &amp; Working Papers</h3><p>I built a tool that calculates materiality, selects audit samples, flags potential misstatements and generates CPA-style working papers.</p>
+<strong>7</strong>Potential audit exceptions flagged for review
+<details><summary aria-label="Explore Project — Audit testing">Explore Project</summary>
+<h4>The problem</h4><p>Manually screening transactions and documenting each finding leaves less time to investigate exceptions.</p>
+<h4>My approach</h4><p>I automated audit planning, sampling and testing. The tool records financial reporting findings in Excel working papers.</p>
+<h4>Sample results</h4><p>The tool screened 422 journal entries, 110 sales records and 75 purchase records, flagging 7 potential exceptions.</p>
+<h4>Tools</h4><p>Python · Excel · OpenAI Codex</p>
+</details><div class="links"><a href="https://github.com/10haseeb/Automated-Audit-Testing-Tool">GitHub ↗</a></div></div></article>
 </div></div></section>
 <section id="skills"><div class="wrap">
 <h2>Technical <em>Expertise</em></h2>
