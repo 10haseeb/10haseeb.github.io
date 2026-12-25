@@ -19,7 +19,7 @@ document.addEventListener('click', event => {
   if (!event.target.closest('header')) setMenu(false);
 });
 
-const viewer = document.querySelector('dialog');
+const viewer = document.querySelector('#image-viewer');
 const screenshot = viewer.querySelector('img');
 document.querySelectorAll('.preview').forEach(link => {
   link.addEventListener('click', event => {
@@ -99,12 +99,36 @@ simulator.addEventListener('input', updateForecast);
 updateForecast();
 simulator.hidden = false;
 
-// Open the selected project before the browser scrolls to its anchor.
-document.querySelectorAll('.project-shortcuts a').forEach(link => {
-  link.addEventListener('click', event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    const project = document.querySelector(link.hash);
-    project.querySelector('details').open = true;
-    project.focus({preventScroll: true});
+// Both the project cards and existing links can open a case study.
+function openProject(id) {
+  const panel = document.getElementById('modal-' + id);
+  if (!panel || panel.open) return;
+  panel.showModal();
+  panel.scrollTop = 0;
+}
+document.querySelectorAll('[data-project]').forEach(card => {
+  card.addEventListener('click', () => openProject(card.dataset.project));
+});
+document.querySelectorAll('.case-modal').forEach(panel => {
+  panel.addEventListener('click', event => {
+    if (event.target === panel) panel.close();
   });
 });
+document.querySelectorAll('a[href="#simulator"]').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    openProject('simulator');
+  });
+});
+function openLinkedProject() {
+  const key = location.hash.slice(1);
+  const card = document.querySelectorAll('[data-project]');
+  const target = Array.from(card).find(item => item.dataset.project === key);
+  if (target) {
+    target.focus();
+    openProject(key);
+  }
+}
+window.addEventListener('hashchange', openLinkedProject);
+openLinkedProject();
